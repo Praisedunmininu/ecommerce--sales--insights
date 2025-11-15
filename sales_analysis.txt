@@ -1,0 +1,84 @@
+
+# Sales Data Analysis
+
+
+# Total rows and B2B Breakdown
+#- Analysis we can make here:
+#- Total rows (row_count): Tells you how many orders exist in the dataset overall.
+#- For example, 128975 rows mean you have 128,975 orders in total.
+#- B2B breakdown (B2B = 0 vs B2B = 1):
+#- B2B = 0 → Regular individual sales
+#- B2B = 1 → Business-to-business orders
+
+Example output:
+#- B2B = 0: 128104
+#- B2B = 1: 871
+
+#- Interpretation: The vast majority of orders are individual sales, only a small portion is B2B.
+
+
+
+# Top 10 SKU Overall: Best selling product
+The top 10 best-selling products in the dataset are as follows:
+# 1. JNE3797-KR-L: 661 units sold
+# 2. JNE3797-KR-M: 561 units sold
+# 3. JNE3797-KR-S: 503 units sold
+# 4. JNE3405-KR-L: 485 units sold
+# 5. J0230-SKD-M: 468 units sold
+# 6. J0230-SKD-S: 421 units sold
+# 7. JNE3797-KR-XL: 415 units sold
+# 8. JNE3405-KR-S: 399 units sold
+# 9. JNE3797-KR-XS: 386 units sold
+# 10. SET268-KR-NP-XL: 373 units sold
+
+# Interpretation:
+# - JNE3797-KR-L is the highest-selling product overall.
+# - These top SKUs contribute significantly to total sales.
+# -You can see which products are performing best overall, which helps with inventory planning, promotions, and trend analysis.
+
+
+
+# Top 10 SKUs By Category
+# The top 10 SKUs across all categories are:
+# 1. Western Dress - JNE3797-KR-L: 661 units
+# 2. Western Dress - JNE3797-KR-M: 561 units
+# 3. Western Dress - JNE3797-KR-S: 503 units
+# 4. kurta - JNE3405-KR-L: 485 units
+# 5. Set - J0230-SKD-M: 468 units
+# 6. Set - J0230-SKD-S: 421 units
+# 7. Western Dress - JNE3797-KR-XL: 415 units
+# 8. kurta - JNE3405-KR-S: 399 units
+# 9. Western Dress - JNE3797-KR-XS: 386 units
+# 10. Set - SET268-KR-NP-XL: 373 units
+
+# Interpretation:
+# - Western Dress category dominates the top-selling products.
+# - kurta and Set categories also have strong-performing SKUs.
+# - This helps identify category leaders and informs inventory and marketing strategies.
+
+
+# Top 10 cities by Total orders
+#- Observation 1: Highest Demand
+#- BENGALURU leads with 10,422 orders — almost 42% more than the second city, HYDERABAD (7,333).
+#- This indicates Bengaluru is the major hub for your sales. Marketing, logistics, and inventory planning should prioritize this city.
+
+#- Observation 2: Major Urban Markets
+#- The top 5 cities (BENGALURU, HYDERABAD, MUMBAI, NEW DELHI, CHENNAI) together contribute ~33,594 orders, which is a significant portion of total orders.
+#- This suggests your business is concentrated in large metropolitan areas — typical for e-commerce in India.
+
+#- Observation 3: Mid-Tier Markets
+#- Cities like PUNE (3,533), KOLKATA (2,166), and GURUGRAM (1,734) show moderate activity.
+#- These could be emerging markets where marketing campaigns or promotions could increase penetration.
+
+#- Observation 4: Lowest Among Top 10
+#- THANE (1,539) and LUCKNOW (1,283) are the smallest contributors among the top 10, showing there’s room for growth in these cities.
+
+#- Insights & Recommendations
+#- Focus on high-performing cities: Ensure inventory and delivery capacity is strong in BENGALURU, HYDERABAD, and MUMBAI.
+#- Growth opportunities: Mid and lower-performing cities (like THANE, LUCKNOW, GURUGRAM) could be targets for localized campaigns or special offers.
+#- Logistics planning: Prioritize warehouse and courier networks near high-demand areas to reduce delivery time.
+#- Marketing strategy: Tier cities into high, medium, and low priority for ads, promotions, and discounts.
+
+
+
+
